@@ -23,10 +23,11 @@
 
 ---
 ### 曜日計算式（変形したグレゴリオ暦の式）
-
+$$
 \[
 h'=\left(y+\left\lfloor \frac{y}{4}\right\rfloor -\left\lfloor \frac{y}{100}\right\rfloor +\left\lfloor \frac{y}{400}\right\rfloor +\left\lfloor \frac{13m+8}{5}\right\rfloor +d\right)\bmod 7
 \]
+$$
 
 - \(y\)：年（1月, 2月は前年の13月,14月とする）  
 - \(m\)：月（3=3月, …, 12=12月, 翌年1=13, 翌年2=14）  
